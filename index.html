@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Móvil CR | Asistencia Automotriz 24/7</title>
+  <style>
+    /* === RESET === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f7fb;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* === HEADER / HERO === */
+    header {
+      background: linear-gradient(rgba(0,64,128,0.8), rgba(0,64,128,0.8)), url("https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1200&q=80") no-repeat center/cover;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .btn {
+      background: #ffcc00;
+      color: #004080;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+    .btn:hover {
+      background: #ffaa00;
+      transform: scale(1.05);
+    }
+
+    /* === SECTION GENERAL === */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #004080;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #ffcc00;
+      margin: 10px auto;
+      border-radius: 2px;
+      animation: slideIn 1s ease;
+    }
+
+    /* === SERVICES CARDS === */
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      width: 280px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      color: #004080;
+      margin-bottom: 10px;
+    }
+
+    /* === TESTIMONIOS (CAROUSEL SIMPLE) === */
+    .testimonials {
+      background: #004080;
+      color: white;
+      padding: 60px 20px;
+      position: relative;
+    }
+    .testimonial {
+      max-width: 700px;
+      margin: auto;
+      display: none;
+      animation: fadeIn 1s ease;
+    }
+    .testimonial.active {
+      display: block;
+    }
+
+    /* === FOOTER === */
+    footer {
+      background: #222;
+      color: #aaa;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    footer p {
+      margin: 8px 0;
+    }
+
+    /* === ANIMACIONES === */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes slideIn {
+      from {width: 0;}
+      to {width: 60px;}
+    }
+
+    /* === RESPONSIVE === */
+    @media(max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      .services { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- HERO -->
+  <header>
+    <h1>Doctor Móvil CR</h1>
+    <p>Asistencia Automotriz 24/7 en Costa Rica 🚗⚡</p>
+    <a href="https://wa.me/50688888888" class="btn">¡Contáctanos en WhatsApp!</a>
+  </header>
+
+  <!-- SERVICIOS -->
+  <section>
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <h3>🔋 Cambio de batería</h3>
+        <p>Instalación a domicilio y revisión eléctrica completa.</p>
+      </div>
+      <div class="card">
+        <h3>🛞 Cambio de llantas</h3>
+        <p>Rápido y seguro en cualquier punto del GAM.</p>
+      </div>
+      <div class="card">
+        <h3>🔧 Mecánica ligera</h3>
+        <p>Soluciones inmediatas sin necesidad de taller.</p>
+      </div>
+      <div class="card">
+        <h3>🚙 Asistencia en carretera</h3>
+        <p>Remolque, arranques y auxilio vial en minutos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <div class="testimonials">
+    <h2 style="color:white;">Lo que dicen nuestros clientes</h2>
+    <div class="testimonial active">
+      <p>"Me salvaron en plena carretera, llegaron en 15 minutos. ¡Excelente servicio!"</p>
+      <strong>- Juan P.</strong>
+    </div>
+    <div class="testimonial">
+      <p>"Rápidos y profesionales, además muy amables. Los recomiendo al 100%."</p>
+      <strong>- María G.</strong>
+    </div>
+    <div class="testimonial">
+      <p>"Servicio de primera, me cambiaron la batería en casa sin problema."</p>
+      <strong>- Carlos R.</strong>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>📍 San José, Costa Rica</p>
+    <p>📲 WhatsApp: 8888-8888</p>
+    <p>© 2025 Doctor Móvil CR</p>
+  </footer>
+
+  <!-- JS PARA TESTIMONIOS -->
+  <script>
+    let index = 0;
+    const testimonials = document.querySelectorAll('.testimonial');
+    function showTestimonial() {
+      testimonials.forEach((t, i) => {
+        t.classList.remove('active');
+        if(i === index) t.classList.add('active');
+      });
+      index = (index + 1) % testimonials.length;
+    }
+    setInterval(showTestimonial, 4000);
+  </script>
+</body>
+</html>
+
